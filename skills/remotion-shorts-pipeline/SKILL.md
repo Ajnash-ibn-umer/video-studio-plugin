@@ -76,7 +76,7 @@ Write `shorts/<slug>/script.md` with:
 For each beat, decide whether it **earns** a reaction (hook shock, roast, confusion, panic, hype, verdict — ~25–40% of beats; never on code/diagram/spec beats). For earned beats:
 
 1. Run `python3 ~/.gemini/config/plugins/video-studio/scripts/pick_assets.py <emotion> --n 6 [--character mohanlal]` to list emotion-matched candidates from `assets/malayalam-memes/catalog.json` (558 items: 550 MP4 reactions + 8 SVG stickers) and `assets/malayalam-sfx/catalog.json` (12 SFX).
-2. **Multiple stickers/GIFs per scene**: a scene may stack **2–3 reactions** (e.g. a main reaction `640–840px` + a secondary/sticker accent, or a quick A→B cut within the beat). Give each a time window (`at`/`until` frames), position, size, and rotation so they never overlap each other, the captions (`y ≥ 1420` stays clear), or critical content.
+2. **Multiple stickers/GIFs per scene**: a scene may stack **2–3 reactions** (e.g. a main reaction `640–840px` + a secondary/sticker accent, or a quick A→B cut within the beat). Place GIFs/stickers in the **bottom zone** of the reel (above `y = 1420`), give each a time window (`at`/`until` frames), position, size, and rotation, and **never overlap** source images, videos, each other, captions (`y ≥ 1420` stays clear), or critical content.
 3. Pick **at most one SFX** per earned beat, matched by emotion, with `at_s`, trim length (usually ≤ 3s with `afade`), and `suggested_gain_db`.
 4. Show the plan to the user as a table and wait for approval:
 
