@@ -57,6 +57,8 @@ Whenever creating a **new video** and the user has not already specified their c
 
 ## Step 1: Script & Beat Sheet
 
+Use `storytelling-hooks` to craft the opening hook (`s01`) and follow the chosen **Explanation Style** (`ai-video-storyboard`). Break the script into `6–10` punchy beats (or `10–12` beats for `ByteMonk Technical Deep-Dive`) targeting `45–70s` (or `90–150s` for deep-dives) at `30 fps`. Keep spoken `tts_text` natural and conversational, and keep on-screen caption `text` concise (word-pop chunks).
+
 > **AI-generated footage or >15s multi-shot plans?** Use the `ai-video-storyboard` skill to produce the shot list (Visual Theme + per-shot prompts + audio direction), then continue here for captions, VO, SFX, and render.
 
 Write `shorts/<slug>/script.md` with:
