@@ -38,7 +38,7 @@ flowchart TD
     F -- "Changes requested" --> E
     F -- "Approved" --> G["Step 2: creator-voice-tts<br/>Gemini 3.8 Flash TTS → -16 LUFS WAV"]
     G --> H["Pause Alignment & Sync<br/>silencedetect + RMS → beats.json & vo.gen.ts"]
-    H --> I["Step 3: Visual Media Prep<br/>Screen · Stock · Demos · Keyframes · Memes"]
+    H --> I["Step 3: Visual Media Prep<br/>Web Capture · Screen · Stock · Demos · Keyframes · Memes"]
     I --> J["Step 4: SFX Plan (sfx-plan.json)<br/>UI SFX + Approved Malayalam SFX"]
     J --> K["Step 5: Register & QA Stills<br/>gen-registry + frames.mjs --scale=0.5"]
     K --> L["H.264 Render & Audio Mux<br/>-map 0:v:0 -map 1:a:0 + volumedetect"]

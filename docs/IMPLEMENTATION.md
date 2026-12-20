@@ -99,7 +99,7 @@ Before writing scripts or scaffolding compositions, the agent collects 6 decisio
 2. **Animation Style** (`Calm Studio Bezier`, `Energetic Comic Pop`, `3D Perspective & Parallax`, `Editorial Data & Loop`, `Fireship–Awesome Newsroom & Meme Slam`, `ByteMonk Systems Motion`)
 3. **Stickers / GIFs Layer** (`None`, `Malayalam Tenor MP4s + SVG stickers`, `Comic-ink stickers only`, or `Custom/theme-matched`)
 4. **Voiceover Style & Language** (3 Gemini creator presets, descriptive Malayalam/Manglish, or No VO / custom audio)
-5. **Visual Media Source** (screen recording, Mixkit stock, official demos, AI keyframes, or pure motion graphics)
+5. **Visual Media Source** (web screenshots/recordings/videos, screen recording, Mixkit stock, official demos, AI keyframes, or pure motion graphics)
 6. **Duration & Loop** (`1080×1920`, `30 fps`, ~45–70s punchy or 90–150s deep-dive, optional `~1.4–1.5s` loop dissolve back to Frame 0)
 
 #### Stage 1 & 1B — Script, Storyboard & Confirmation Gate
@@ -111,7 +111,7 @@ Before writing scripts or scaffolding compositions, the agent collects 6 decisio
   ```bash
   python3 ~/.gemini/config/plugins/video-studio/scripts/pick_assets.py <emotion> --n 6
   ```
-- Presents the full script, timing plan, asset links, and meme/SFX storyboard table and **halts until the user explicitly approves**.
+- Presents the full script, timing plan, asset links (including related web videos and target URLs for web screenshots/recordings), and meme/SFX storyboard table and **halts until the user explicitly approves**.
 
 ---
 

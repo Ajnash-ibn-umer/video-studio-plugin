@@ -67,7 +67,7 @@ Write `shorts/<slug>/script.md` with:
 1. **Full Script** — Every beat with both on-screen caption `text` and spoken `tts_text`.
 2. **Production Plan** — Target duration, frame rate, chosen design & animation style, voiceover preset, beat-by-beat visual/scene plan, SFX cues, and loop/ending behavior.
 3. **Meme & SFX Storyboard (when memes/pop-culture are used)** — see below.
-4. **Asset Links (Optional)** — List any external/source links (stock footage URLs, official demos, Tenor/meme links, reference articles) or local file paths (screen recordings, audio, generated keyframes). If none are needed, state `None (pure motion graphics)`.
+4. **Asset Links (Optional)** — List any external/source links (stock footage URLs, official demos, Tenor/meme links, reference articles, **related web videos**, or **target URLs for web screenshots/screen recordings**) and local file paths (screen recordings, audio, generated keyframes). If none are needed, state `None (pure motion graphics)`.
 
 ### Meme & SFX Storyboard (planning stage)
 
@@ -106,6 +106,7 @@ Structure `shorts/<slug>/beats.json` with:
 ## Step 3: Visual Media Prep
 
 Choose the media source matching the Short:
+- **Web Screenshots, Screen Recordings & Related Videos**: Capture live web screenshots or screen recordings of related product pages, docs, or dashboards (via `browser` subagent or `chrome-devtools-mcp` `take_screenshot`/`screencast_start`), or download related web videos (`yt-dlp`) listed in the Step 1B plan, then crop/scale to `1080×1920` (or `16:10` / `16:9` card frames) in `shorts/<slug>/media/`.
 - **Redacted Screen Recordings**: Crop/extract aspect-locked `1920×1200` frames avoiding the OS top bar (`minY = 116`) and emit `clipFrames.gen.ts`.
 - **Curated Stock Video (Mixkit)**: Follow `scripts/prepare_stock_short.py` to download HD MP4s (`720p` preferred, `1080p` fallback) into `media/projects/<slug>/raw/`, extract 16:10 JPEG frame sequences, and generate `clipFrames.gen.ts`.
 - **Official Product Demos**: Follow `scripts/prepare_official_demos.py`.
