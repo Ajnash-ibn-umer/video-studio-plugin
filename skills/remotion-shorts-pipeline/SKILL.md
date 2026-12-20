@@ -40,6 +40,8 @@ Whenever creating a **new video** and the user has not already specified their c
    - Target length (default `45–70s`, `1080×1920`, `30 fps`, or `90–150s` for deep-dives) and whether to add a `~1.4s–1.5s` seamless loop dissolve back to Frame 0.
 7. **Rendering Target**:
    - `Local` or `Colab` (`colab-mcp`). If `Colab` is chosen but not configured/connected, notify the user and fall back to `Local`.
+8. **Explanation Style (Storyboard Structure)**:
+   - `Tech / SaaS / Dev Explainer` | `ByteMonk Technical Deep-Dive` (`90–120s`, `10–12` beats) | `Fireship Code Report` | `Brand / Story Narrative` | `Food / Fashion / Travel Showcase` (see `ai-video-storyboard/references/genre-templates.md`).
 
 ## Directory Layout
 
