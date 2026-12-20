@@ -34,8 +34,8 @@ Whenever creating a **new video** and the user has not already specified their c
    - `Malabar Malayalam-English Slang` (Kozhikode/Malappuram Manglish)
    - `Descriptive Malayalam/Manglish Tech Creator` (deep-dive explainers)
    - `No VO / Custom audio file`
-5. **Visual Media Source**:
-   - Redacted screen recording | Mixkit stock footage | Official product demos | Generated 3D anime/illustration keyframes | Pure motion graphics
+5. **Visual Media Sources (Multi-Select)**:
+   - Allow selecting **multiple** sources (`is_multi_select: true`), since different scenes can use different media: Screen recording | Web screenshots & screen records | Google Flow (`flow-mcp`) AI video | Mixkit stock footage | Official product demos | Generated 3D anime/illustration keyframes | Pure motion graphics
 6. **Duration & Loop**:
    - Target length (default `45–70s`, `1080×1920`, `30 fps`, or `90–150s` for deep-dives) and whether to add a `~1.4s–1.5s` seamless loop dissolve back to Frame 0.
 7. **Rendering Target**:
@@ -67,7 +67,7 @@ Write `shorts/<slug>/script.md` with:
 **Stop before generating any video, audio, or media assets.** Present a clear pre-generation review to the user and **wait for explicit confirmation**:
 
 1. **Full Script** — Every beat with both on-screen caption `text` and spoken `tts_text`.
-2. **Production Plan** — Target duration, frame rate, chosen design & animation style, voiceover preset, beat-by-beat visual/scene plan, SFX cues, and loop/ending behavior.
+2. **Production Plan** — Target duration, frame rate, chosen design & animation style, voiceover preset, **per-scene visual media source(s) with description** (mapping each beat to the selected Step 0 sources), SFX cues, and loop/ending behavior.
 3. **Meme & SFX Storyboard (when memes/pop-culture are used)** — see below.
 4. **Asset Links (Optional)** — List any external/source links (stock footage URLs, official demos, Tenor/meme links, reference articles, **related web videos**, or **target URLs for web screenshots/screen recordings**) and local file paths (screen recordings, audio, generated keyframes). If none are needed, state `None (pure motion graphics)`.
 
