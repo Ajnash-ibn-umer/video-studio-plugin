@@ -9,6 +9,7 @@ When creating, editing, or rendering vertical Shorts, Reels, or voiceovers in th
   4. **Voiceover Style & Language** — Descriptive Malayalam/Manglish Tech Creator (default for Malayalam explainers), Sharp Energetic Tech Creator (English/Manglish), Warm Conversational Kerala (English), Malabar Malayalam-English Slang, or No VO / custom audio
   5. **Visual Media Source** — Screen recording, Mixkit stock footage, **Google Flow (`flow-mcp`) AI video**, official product demos, generated 3D anime/illustration keyframes, or pure motion graphics
   6. **Duration / Loop** — Default `1080×1920`, `30 fps` (~45–70s for punchy Shorts, **90–150s** for descriptive deep-dives) with optional seamless loop ending
+  7. **Rendering Target** — `Local` or `Colab` (if `Colab` is selected but not configured/connected, notify the user and fall back to `Local`)
 - **Verify Script, Plan & Asset Links Before Generating (Mandatory Gate)**: Before generating any video assets (TTS voiceover, downloaded/generated media, Remotion renders, or final mux), **ALWAYS show the user and wait for explicit confirmation of**:
   1. The full **script** (spoken `tts_text` and on-screen caption `text` for every beat)
   2. The **video plan** (beat timing/frames, chosen design & animation style, visual/scene layout, SFX cues, and ending/loop behavior)

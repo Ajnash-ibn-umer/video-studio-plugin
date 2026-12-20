@@ -38,6 +38,8 @@ Whenever creating a **new video** and the user has not already specified their c
    - Redacted screen recording | Mixkit stock footage | Official product demos | Generated 3D anime/illustration keyframes | Pure motion graphics
 6. **Duration & Loop**:
    - Target length (default `45–70s`, `1080×1920`, `30 fps`, or `90–150s` for deep-dives) and whether to add a `~1.4s–1.5s` seamless loop dissolve back to Frame 0.
+7. **Rendering Target**:
+   - `Local` or `Colab` (`colab-mcp`). If `Colab` is chosen but not configured/connected, notify the user and fall back to `Local`.
 
 ## Directory Layout
 
