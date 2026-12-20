@@ -1,0 +1,15 @@
+{
+  "name": "video-studio",
+  "displayName": "Video Studio",
+  "version": "3.6.0",
+  "description": "Multi-style vertical video studio with Fireship-Awesome font style, bundled Chilanka Malayalam font, AI-Studio Dark / Comic-Anime / Anime-3D design systems, 500+ emotion-indexed Malayalam pop-culture meme GIFs & stickers, animation kits, Kerala/Malabar creator voiceover presets, and pre-generation script/plan confirmation.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Create a new vertical Short — ask me which design, animation, and voiceover style to use",
+    "Generate narration with my cloned Kerala creator voice and compare the 3 style presets",
+    "Build a Remotion Short composition, run QA frame checks, and mix VO + SFX + ducked BGM"
+  ],
+  "author": {
+    "name": "Ajnash"
+  }
+}

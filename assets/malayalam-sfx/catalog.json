@@ -1,0 +1,139 @@
+{
+  "name": "Malayalam Pop-Culture SFX",
+  "total": 12,
+  "usage": "Use sparingly: only on emotionally required beats (max 1 SFX per beat, ~25-40% of beats). Duck under VO.",
+  "items": [
+    {
+      "id": "ayyoo-mammootty",
+      "file": "ayyoo-mammootty.mp3",
+      "title": "Ayyoo (Mammootty)",
+      "emotion": "shock",
+      "feel": "sudden dismay / oh no",
+      "use_when": "hook shock, a bad number or failure reveal",
+      "duration_s": 3.27,
+      "suggested_gain_db": -3,
+      "source": "https://www.myinstants.com/media/sounds/ayyyooo-by-mamooty.mp3"
+    },
+    {
+      "id": "ayyoo-jagathy",
+      "file": "ayyoo-jagathy.mp3",
+      "title": "Ayyoo (Jagathy)",
+      "emotion": "panic",
+      "feel": "comic panic wail",
+      "use_when": "RAM/crash/cost panic beats",
+      "duration_s": 5.9,
+      "suggested_gain_db": -3,
+      "source": "https://www.myinstants.com/media/sounds/ayyyooo-by-jagatii.mp3"
+    },
+    {
+      "id": "mohanlal-entry",
+      "file": "mohanlal-entry.mp3",
+      "title": "Thakida Thakida (Mohanlal entry)",
+      "emotion": "flex",
+      "feel": "heroic mass entrance",
+      "use_when": "hero reveal, winner tool/framework entry",
+      "duration_s": 14.1,
+      "suggested_gain_db": -4,
+      "source": "https://www.myinstants.com/media/sounds/thakida-thakida-mohanlal-entry.mp3"
+    },
+    {
+      "id": "mohanlal-mass",
+      "file": "mohanlal-mass.mp3",
+      "title": "Mohanlal mass dialogue",
+      "emotion": "flex",
+      "feel": "confident swagger",
+      "use_when": "final verdict / strong claim",
+      "duration_s": 17.84,
+      "suggested_gain_db": -4,
+      "source": "https://www.myinstants.com/media/sounds/mohanlal-mass-dialogue.mp3"
+    },
+    {
+      "id": "kerala-bus-horn",
+      "file": "kerala-bus-horn.mp3",
+      "title": "Kerala bus horn",
+      "emotion": "alert",
+      "feel": "loud attention horn",
+      "use_when": "scene transition, warning, 'move aside' beat",
+      "duration_s": 8.18,
+      "suggested_gain_db": -5,
+      "source": "https://www.myinstants.com/media/sounds/kerala-bus-horn.mp3"
+    },
+    {
+      "id": "enthu-seyyum-mallayya",
+      "file": "enthu-seyyum-mallayya.mp3",
+      "title": "Enthu seyyum mallayya",
+      "emotion": "helpless",
+      "feel": "resigned helplessness",
+      "use_when": "unavoidable problem, legacy-code despair",
+      "duration_s": 3.5,
+      "suggested_gain_db": -3,
+      "source": "https://www.myinstants.com/media/sounds/enthu-seyyum-mallayya.mp3"
+    },
+    {
+      "id": "eda-chetta",
+      "file": "eda-chetta.mp3",
+      "title": "Eda Chetta",
+      "emotion": "call-out",
+      "feel": "calling someone out",
+      "use_when": "addressing the viewer / a bad practice",
+      "duration_s": 8.18,
+      "suggested_gain_db": -3,
+      "source": "https://www.myinstants.com/media/sounds/eda-chetteee.mp3"
+    },
+    {
+      "id": "suresh-gopi-hype",
+      "file": "suresh-gopi-hype.mp3",
+      "title": "Suresh Gopi hyping",
+      "emotion": "excited",
+      "feel": "over-the-top hype",
+      "use_when": "hype build before reveal",
+      "duration_s": 15.02,
+      "suggested_gain_db": -4,
+      "source": "https://www.myinstants.com/media/sounds/sureshgopi-hyping.mp3"
+    },
+    {
+      "id": "salim-kumar-english",
+      "file": "salim-kumar-english.mp3",
+      "title": "Salim Kumar English",
+      "emotion": "laugh",
+      "feel": "deadpan comic absurdity",
+      "use_when": "roast beat, absurd claim",
+      "duration_s": 14.18,
+      "suggested_gain_db": -3,
+      "source": "https://www.myinstants.com/media/sounds/salim-kumar-english.mp3"
+    },
+    {
+      "id": "dhamu-entho-engane",
+      "file": "dhamu-entho-engane.mp3",
+      "title": "Dhamu: Entho engane",
+      "emotion": "confused",
+      "feel": "bewildered 'how?'",
+      "use_when": "confusing architecture / unexplained behavior",
+      "duration_s": 2.26,
+      "suggested_gain_db": -3,
+      "source": "https://www.myinstants.com/media/sounds/dhamu-entho-engane.mp3"
+    },
+    {
+      "id": "yashodaa-jagathy",
+      "file": "yashodaa-jagathy.mp3",
+      "title": "Yashodaa (Jagathy)",
+      "emotion": "shock",
+      "feel": "dramatic overreaction",
+      "use_when": "comic overreaction to a big surprise",
+      "duration_s": 7.26,
+      "suggested_gain_db": -3,
+      "source": "https://www.myinstants.com/media/sounds/yashodaa-jagathy.mp3"
+    },
+    {
+      "id": "nigesh",
+      "file": "nigesh.mp3",
+      "title": "Nigeshhh",
+      "emotion": "laugh",
+      "feel": "meme punchline",
+      "use_when": "quick punchline tag after a joke",
+      "duration_s": 4.55,
+      "suggested_gain_db": -4,
+      "source": "https://www.myinstants.com/media/sounds/nigeshhh.mp3"
+    }
+  ]
+}

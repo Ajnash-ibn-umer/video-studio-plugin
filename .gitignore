@@ -1,0 +1,26 @@
+# Third-party binary media assets (regenerable via scripts/collect_*.py)
+assets/malayalam-memes/mp4/
+assets/malayalam-sfx/*.mp3
+
+# Local secrets & environment
+.env
+.env.*
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Temporary renders / scratch
+out/
+*.log
